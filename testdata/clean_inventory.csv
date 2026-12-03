@@ -1,0 +1,2 @@
+resource_id,type,size,environment,cpu_avg_pct,network_mbps,running_hours_per_week,commitment,owner,storage_provisioned_gb,storage_used_gb,days_since_access
+i-ok,compute,m5.large,production,50,5,100,reserved,team-web,,,

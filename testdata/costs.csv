@@ -1,0 +1,13 @@
+service,resource_id,daily_cost
+ec2,i-web,20
+ec2,i-web,20
+ec2,i-big,80
+ec2,i-big,80
+ec2,i-dev,10
+ec2,i-dev,10
+ec2,i-old,5
+ec2,i-old,5
+ebs,v-logs,15
+ebs,v-logs,15
+ec2,i-orphan,3
+ec2,i-orphan,3

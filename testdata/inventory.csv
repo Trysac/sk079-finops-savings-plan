@@ -1,0 +1,7 @@
+resource_id,type,size,environment,cpu_avg_pct,network_mbps,running_hours_per_week,commitment,owner,storage_provisioned_gb,storage_used_gb,days_since_access
+i-web,compute,m5.large,production,55,40,168,none,team-web,,,
+i-big,compute,m5.4xlarge,production,5,10,168,reserved,team-data,,,
+i-dev,compute,t3.large,dev,25,2,168,none,team-web,,,
+i-old,compute,t3.small,production,0.5,0,168,reserved,team-web,,,
+v-logs,storage,gp3,production,,,,,team-data,500,100,200
+i-orphan,compute,t3.micro,production,40,5,100,reserved,,,,
