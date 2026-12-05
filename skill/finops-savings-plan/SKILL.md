@@ -1,6 +1,8 @@
 ---
 name: finops-savings-plan
 description: "Turn a cloud billing CSV export and a resource inventory file into a prioritized savings plan: rightsizing, reservations, scheduled shutdown, idle resources, with monthly savings estimates. Offline. Use when reducing a cloud bill from a billing export and resource inventory."
+metadata:
+  version: "1.0.0"
 ---
 
 # FinOps savings plan (lite)
@@ -9,6 +11,14 @@ description: "Turn a cloud billing CSV export and a resource inventory file into
 
 The user wants to reduce a cloud bill, attached a cost export or inventory, asks about reserved
 instances or savings plans, or asks which resources can be shut down.
+
+## When NOT to use
+
+- The cost of a pending Terraform change: use iac-cost-impact-review.
+- LLM API spend: use llm-finops.
+- Buying reservations or shutting down resources: the plan estimates savings; changes are made in the provider by you.
+- No billing export: the analysis needs a billing CSV and an inventory file; it never reads cloud accounts.
+- A combined review of cost, backups and IaC: the cloud-finops-iac-pack router sequences it.
 
 ## Flow
 
