@@ -12,6 +12,18 @@ go install github.com/Trysac/sk079-finops-savings-plan/cmd/savingsplan@latest
 
 The binary is `savingsplan`. The free skill lives in `skill/finops-savings-plan/` and works without the CLI.
 
+## Use it in an agent
+
+The skill is the folder `skill/finops-savings-plan/`. Copy it to where your agent looks for skills; for Claude Code:
+
+```sh
+git clone --depth 1 https://github.com/Trysac/sk079-finops-savings-plan.git
+mkdir -p ~/.claude/skills
+cp -r sk079-finops-savings-plan/skill/finops-savings-plan ~/.claude/skills/
+```
+
+Start a new session and ask for the task ("Where can we cut this cloud bill?") or call it by name: `/finops-savings-plan`.
+
 ## Usage
 
 ```sh
